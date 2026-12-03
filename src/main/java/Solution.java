@@ -61,11 +61,5 @@ public class Solution {
         return RTresult_String;
     }
 
-
-public static void main(String[] args) {
-    Solution s = new Solution();
-    System.out.println(s.everyOtherChar("Computer"));   // Cmue
-}
-
 }
 
